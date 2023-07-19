@@ -1,29 +1,53 @@
 # Summary
-...
+... explain how to collect and process data.
 
-# Details
-## Operation
+# Operation
+
+
+
+# Interface
+## Run panel
 ### Processing (img)
 - Process (img)
+
+Process data. Press after options are set in the options panel.
+
 - Quit (img)
+
+Quit the program when execution is finished and output is as desired.
 - Task indicator (img)
+
+Indicates current task running.
 ### Save calibration file
 - Save control
+
+The program can save the calibrated voltage-phase curves for each SLM pixel into a file. Press to write output to file. It is recommended to check that there are no errors in the voltage-phase graphs (discontinuities, sudden jumps) before pressing this button.
 - Confirmation
 
-## Control tabs (img, red box around tabs)
+Indicator lights up when calibration file is finished saving.
+
+## Options panel (img, red box around tabs)
 ### File
+
+See Program Documentation for file format requirements and specifications. 
 - Import
-See Program Documentation for required file format. 
   - Spectra folder
+
+Select folder containing collected spectrum data.
   - Voltage file
+
+Select file containing voltage data.
 - Export
   - Calibration folder
+
+Select folder to save calibration output.
   - Filename
+
+Calibration output filename. It is recommended to specify which mask is being calibrated.
 ### Pixel
 - Calibration
 
-Pixel-wavelength calibration information. Input the two sampled pixel numbers and corresponding wavelengths.
+Pixel-wavelength calibration information. Input the two sampled pixel numbers and corresponding wavelengths .
 - SLM Info
 
 Number of pixels in the SLM.
@@ -34,14 +58,69 @@ Min and max voltages. Used to restrict the voltage range which is calibrated. En
 This setting is usually only necessary when the starting voltage in the collected data falls below 450 counts.
 - Wavelength
 
-Min and max wavelength. Used to specify endpoints of the wavelength range to calibrate. Choose values so that most voltage-transmission curves in the wavelength range (as indicated in the Info Bar) have enough signal-to-noise ratio to retrieve phase without errors. It isn't necessary for the wavelength values to match the wavelengths actually sampled, the nearest sampled wavelength will be chosen automatically. 
+Min and max wavelength. Used to specify endpoints of the wavelength range to calibrate. Choose values so that most voltage-transmission curves in the wavelength range (as indicated in the info bar) have enough signal-to-noise ratio to retrieve phase without errors. It isn't necessary for the wavelength values to match the wavelengths actually sampled, the nearest sampled wavelength will be chosen automatically. 
 Wavelengths outside the specified range are not processed for phase calibration. Instead, the phase-voltage calibration from the nearest endpoint will be used as a good approximation. Ensure especially that the phase calibration at the endpoints of the wavelength range are as expected. 
 
 ### Processing
+- Denoising
 
-## Info Bar
+A rolling average is performed on the data to reduce noise. The default value of 11 was found to be a good balance of noise reduction and fidelity for the datasets used. If necessary, specify the window size (number of points) here. Note that a larger window size is not always helpful, as it reduces the peak size and narrows the usable voltage range.
+- Zeroes
 
-## Graph panels
-### Voltage-transmission
-### Extracted data
+The program finds zero crossings in the voltage-transmission graph as part of the normalizing/baseline correction process. A maximum or minimum is found between between every two zero crossings **and the voltage endpoints**. Set this option to restrict the range in which these zeroes are looked for. This is necessary so that zero crossings which do not lead to maximums or minimums are not considered.
+- Error correction
+
+In case of errors in retrieving the calibration for wavelengths in the middle of the spectrum that can't be easily resolved, this option allows for the calibration data for those problematic wavelengths to be extrapolated using the nearest error-free wavelengths. Note that errors will still be displayed in the status ribbon and error panel when this option is on, but the output phase will be corrected.
+
+## Info bar
+- Calibrated range
+
+Displays the exact wavelengths that are processed. Wavelengths outside of this range are not processed, but instead have their calibration extrapolated. This range is controlled by the wavelength bounds in the options panel.
+- File location
+
+File path for the saved calibration file. Only displays after the file is saved.
+
+## Error handling
+### Status ribbon
+Indicates error in a module when red. Further information about the error can be found in the error panel.
+### Error panel
+Information corresponding to errors indicated in the status ribbon.
+- Read
+
+Errors encountered while files were being read. Typically, this is due to the the specified files not existing (deleted, moved, etc.)
+- Zeroes
+
+The number of zero crossings for certain wavelengths is not consistent with others in the calibrated range. This may not need correcting if all the voltage-phase graphs are as expected. If correction is necessary, options include restricting the search range for zero crossings <hyperlink> or enabling extrapolation <hyperlink> in the Processing tab of the options panel. If only a few errors are present, extrapolation is typically sufficient, but more extensive errors may require specifying a better search range or recollecting data.
+
+- Phase
+
+The maximum second derivative of the voltage-phase graph at certain wavelengths is above the threshold value, intended to detect jumps and discontinuities. This is typically problematic and requires checking the graphs at the listed wavelengths. Errors are usually caused by zero crossings found in places they shouldn't be (see above for correction strategies). If only a few wavelengths in the middle of the spectrum have errors, the extrapolation option <hyperlink> can correct for this. If the graph is as expected, then the warning threshold may be too low, and can be set to a different value.
+
+- Write
+
+Errors encountered while writing output. Troubleshoot as necessary.
+
+## Graph panel
+Displays graphical information at a certain wavelength/SLM pixel. The vertical scrollbar can be used to scroll through all wavelengths.
+- View ribbon
+
+Indicates the wavelength and SLM pixel for which the graphs are displayed. Either field can be set to select a wavelength/pixel. The wavelength field will automatically find the nearest wavelength that exists. 
+- Voltage-transmission (top graph)
+
+Displays the voltage-transmission information at the specified wavelength. 
+  - Labview graph palette (bottom left): used to manipulate the graph, such as zooming in/out, panning, etc. (see online LabView documentation).
+  - X-scrollbar (bottom): for navigating the x-axis when zoomed in.
+  - Plot selector (bottom right): select desired graphs to display. The "raw" graph is the transmission graph which is globally normalized to fit in the display, the "denoised" graph is the result of the rolling average, and the "normalized" graph is the result of amplitude and offset deviation correction.
+  - Cursors (on graph, top right): The yellow vertical lines indicate locations in which zeroes are found. This may be convenient for troubleshooting errors. Detailed information is given in the cursor palette in the top right. 
+For wavelengths outside the calibrated range, the transmission will default to a line, but the phase output is actual.
+- Extracted data (bottom graph)
+
+Select data to see using the tab switcher. The LabView graph palette is available in the bottom left, and the x-scrollbar is available when zoomed in.
+  - Output phase: voltage-phase information (to be) written into the calibration file. This will reflect all processing, including error correction.
+  - Raw phase: voltage-phase information retrieved before error correction.
+  - Amplitude: the retrieved amplitude deviation of the sinusoid as a function of voltage. This is corrected for in the normalization process.
+  - Offset: the retrieved offset deviation of the sinusoid as a function of voltage. This is corrected for in the normalization process.
+
+## Raw transmission indicator
+Displays the raw transmission data that was collected as an intensity graph. The yellow and red cursor bound the range which is calibrated. Relative to the red cursor, the yellow cursor should be in the bottom-left. The blue cursor marks the voltage-transmission trace being viewed in the graph panel.
 
