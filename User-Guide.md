@@ -125,3 +125,5 @@ Displays the raw transmission data that was collected as an intensity graph. The
   - Red: Marks maximum voltage and wavelength.
   - Blue: Marks wavelength of the voltage-transmission trace being viewed in the graph panel.
 
+# Compatibility details
+
