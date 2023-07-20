@@ -1,6 +1,8 @@
 # Summary
 ... explain how to collect and process data.
 
+Changes to any settings in the options pane are not reflected until data is reprocessed.
+
 # Operation
 
 
@@ -26,9 +28,9 @@
 - Save toggle: The program can save the calibrated voltage-phase curves for each SLM pixel into a file. Toggle to write output to file. It is recommended to check that there are no errors in the voltage-phase graphs (discontinuities, sudden jumps) before enabling save.
 - Saved indicator: Lights up when calibration file is finished saving.
 
-## Options panel (img, red box around tabs)
+## Options panel
 ### File
-
+![file](/assets/88857710/11b74354-9b91-4417-b49b-b6a25e2f7d46)
 See Program Documentation for file format requirements and specifications. 
 - Import
   - Spectra folder: Select folder containing collected spectrum data.
@@ -38,18 +40,22 @@ See Program Documentation for file format requirements and specifications.
   - Filename: Calibration output filename. It is recommended to specify which mask is being calibrated.
 
 ### Pixel
+![pixel](/assets/88857710/5c797b22-3b28-4d3d-b337-0746d7db6e2f)
 - Calibration: Pixel-wavelength calibration information. Input the two sampled pixel numbers and corresponding wavelengths .
 - SLM Info: Number of pixels in the SLM.
+
 ### Bounds
+![bounds](/assets/88857710/7ab2c37a-94f2-433b-9c5f-fa6186ca7d52)
 - Voltage: Min and max voltages. Use to restrict the voltage range which is calibrated. Ensure that the transmission curve within the voltage range is as expected. If the specified range is greater than the range in the collected data, the program will use as much data as is available.
 This setting is usually only necessary when the starting voltage in the collected data falls below 450 counts.
 - Wavelength: Min and max wavelength. Use to specify endpoints of the wavelength range to calibrate. Choose values so that most voltage-transmission curves in the wavelength range (as indicated in the info bar) have enough signal-to-noise ratio to retrieve phase without errors. It isn't necessary for the wavelength values to match the wavelengths actually sampled, the nearest sampled wavelength will be chosen automatically. 
 Wavelengths outside the specified range are not processed for phase calibration. Instead, the phase-voltage calibration from the nearest endpoint will be used as a good approximation. Ensure especially that the phase calibration at the endpoints of the wavelength range are as expected. 
 
 ### Processing
+![processing](/assets/88857710/8833e9e8-12c1-450d-8f66-3aa11246970b)
 - Denoising: A rolling average is performed on the data to reduce noise. The default value of 11 was found to be a good balance of noise reduction and fidelity for the datasets used. If necessary, specify the window size (number of points) here. Note that a larger window size is not always helpful, as it reduces the peak size and narrows the usable voltage range.
-- Zeroes: The program finds zero crossings in the voltage-transmission graph as part of the normalizing/baseline correction process. A maximum or minimum is found between between every two zero crossings **and the voltage endpoints**. Set this option to restrict the range in which these zeroes are looked for. This is necessary so that zero crossings which do not lead to maximums or minimums are not considered.
-- Error correction: In case of errors in retrieving the calibration for wavelengths in the middle of the spectrum that can't be easily resolved, this option allows for the calibration data for those problematic wavelengths to be extrapolated using the nearest error-free wavelengths. Note that errors will still be displayed in the status ribbon and error panel when this option is on, but the output phase will be corrected.
+- Zeroes: The program finds zero crossings in the voltage-transmission graph as part of the normalizing/baseline correction process. A maximum or minimum is found between between every two zero crossings **and the voltage endpoints**. Set values to restrict the range in which these zeroes are looked for. This is necessary so that all extrema found are real extremums which would be found in the `cos(arctan(x))` graph.
+- Error correction: In case of errors in retrieving the calibration for wavelengths in the middle of the spectrum that can't be easily resolved, toggle and reprocess to enable error correction via extrapolation. The calibration data for those problematic wavelengths will be extrapolated using the nearest error-free wavelengths. Note that errors will still be displayed in the status ribbon and error panel when this option is on, but the output phase will be corrected.
 
 ## Info bar
 - Calibrated range: Displays the exact wavelengths that are processed. Wavelengths outside of this range are not processed, but instead have their calibration extrapolated. This range is controlled by the wavelength bounds in the options panel.
