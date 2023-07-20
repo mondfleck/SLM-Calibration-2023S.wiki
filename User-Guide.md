@@ -11,9 +11,9 @@
 
 
 <span style="display:inline-block;"> 
-<img src="/assets/88857710/35e8c1c6-c9f0-4020-8d37-71dc91634974" style="max-width:10%;height:auto;"></img> 
-<img src="/assets/88857710/257fbd54-1355-45d1-87c5-e43b52229729" style="max-width:30%;height:auto;"></img> 
-<img src="/assets/88857710/0ab9504f-a775-4389-a0ab-12b65c3308ee" style="max-wdith:30%;height:auto;"></img>
+<img src="/assets/88857710/35e8c1c6-c9f0-4020-8d37-71dc91634974" width="30%"></img> 
+<img src="/assets/88857710/257fbd54-1355-45d1-87c5-e43b52229729" width="30%"></img> 
+<img src="/assets/88857710/0ab9504f-a775-4389-a0ab-12b65c3308ee" width="30%"></img>
 </span>
 
 
