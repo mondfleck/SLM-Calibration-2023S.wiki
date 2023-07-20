@@ -5,7 +5,6 @@ Changes to any settings in the options pane are not reflected until data is repr
 
 # Operation
 Program file structure, how to open, data collection before, etc.
-If want to use different data collection method, see file format requirements in documentation...
 What program does at a high level. How it is meant to be used.
 
 
