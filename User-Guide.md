@@ -89,7 +89,7 @@ Information corresponding to errors indicated in the status ribbon.
 ## Graph panel
 ![graphs](/assets/88857710/5d385265-e2ef-4269-8ba2-9100e1a48a57)
 
-Displays graphical information at a certain wavelength/SLM pixel. The vertical scrollbar can be used to scroll through all wavelengths.
+Displays graphical information at a certain wavelength/SLM pixel. The vertical scrollbar (right) can be used to scroll through all wavelengths.
 ### View ribbon
 ![view ribbon](https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/aec07ba6-eb11-4810-bc5c-c0e2469b282b)
 
