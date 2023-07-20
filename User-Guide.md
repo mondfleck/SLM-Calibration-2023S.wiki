@@ -42,7 +42,7 @@ See Program Documentation for file format requirements and specifications.
 
 ### Pixel
 ![pixel](/assets/88857710/5c797b22-3b28-4d3d-b337-0746d7db6e2f)
-- Calibration: Pixel-wavelength calibration information. Input the two sampled pixel numbers and corresponding wavelengths .
+- Calibration: Pixel-wavelength calibration information. Input the two sampled pixel numbers and corresponding wavelengths.
 - SLM Info: Number of pixels in the SLM.
 
 ### Bounds
