@@ -33,7 +33,7 @@ What program does at a high level. How it is meant to be used.
 ### File
 ![file](/assets/88857710/11b74354-9b91-4417-b49b-b6a25e2f7d46)
 
-See [Compatibility](/User-Guide#compatibility) for file format requirements and specifications. 
+See [Compatibility](#compatibility) for file format requirements and specifications. 
 - Import
   - Spectra folder: Select folder containing collected spectrum data.
   - Voltage file: Select file containing voltage data.
