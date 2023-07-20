@@ -4,7 +4,7 @@
 Changes to any settings in the options pane are not reflected until data is reprocessed.
 
 # Operation
-
+Program file structure, how to open, data collection before, etc.
 
 
 # Interface
