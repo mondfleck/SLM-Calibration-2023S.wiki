@@ -59,13 +59,25 @@ Wavelengths outside the specified range are not processed for phase calibration.
 - Error correction: In case of errors in retrieving the calibration for wavelengths in the middle of the spectrum that can't be easily resolved, toggle and reprocess to enable error correction via extrapolation. The calibration data for those problematic wavelengths will be extrapolated using the nearest error-free wavelengths. Note that errors will still be displayed in the status ribbon and error panel when this option is on, but the output phase will be corrected.
 
 ## Info bar
+![info bar](/assets/88857710/9911ed6c-277a-43d0-a897-b79d4d841901)
 - Calibrated range: Displays the exact wavelengths that are processed. Wavelengths outside of this range are not processed, but instead have their calibration extrapolated. This range is controlled by the wavelength bounds in the options panel.
 - File location: File path for the saved calibration file. Only displays after the file is saved.
 
 ## Error handling
 ### Status ribbon
+![status bar off](/assets/88857710/acd243de-16e3-49fd-9b0a-c3252bfd468c)
+![status bar on](/assets/88857710/21442912-2a56-40a3-a6cd-c32723e981ef)
+
 Indicates error in a module when red. Further information about the error can be found in the error panel.
 ### Error panel
+
+<span>
+<img src="/assets/88857710/a43f6e78-7fc1-403c-b10d-28380e0cd21d" width="23%"></img>
+<img src="/assets/88857710/33635b11-8e52-4d55-8a08-61a75840cfa0" width="23%"></img>
+<img src="/assets/88857710/ddd239ff-9f2c-4143-ba2f-e356bd9c9108" width="23%"></img>
+<img src="/assets/88857710/67b0cbf0-900e-4fd8-9b68-f653ba96c37d" width="23%"></img>
+</span>
+
 Information corresponding to errors indicated in the status ribbon.
 - Read: Errors encountered while files were being read. Typically, this is due to the the specified files not existing (deleted, moved, etc.)
 - Zeroes: The number of zero crossings for certain wavelengths is not consistent with others in the calibrated range. This may not need correcting if all the voltage-phase graphs are as expected. If correction is necessary, options include restricting the search range for zero crossings <hyperlink> or enabling extrapolation <hyperlink> in the Processing tab of the options panel. If only a few errors are present, extrapolation is typically sufficient, but more extensive errors may require specifying a better search range or recollecting data.
