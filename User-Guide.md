@@ -87,22 +87,37 @@ Information corresponding to errors indicated in the status ribbon.
 - Write: Errors encountered while writing output. Troubleshoot as necessary.
 
 ## Graph panel
+![graphs](/assets/88857710/5d385265-e2ef-4269-8ba2-9100e1a48a57)
+
 Displays graphical information at a certain wavelength/SLM pixel. The vertical scrollbar can be used to scroll through all wavelengths.
-- View ribbon: Indicates the wavelength and SLM pixel for which the graphs are displayed. Either field can be set to select a wavelength/pixel. The wavelength field will automatically find the nearest wavelength that exists. 
-- Voltage-transmission (top graph): Displays the voltage-transmission information at the specified wavelength. 
+### View ribbon
+![view ribbon](https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/aec07ba6-eb11-4810-bc5c-c0e2469b282b)
+
+Indicates the wavelength and SLM pixel for which the graphs are displayed. Either field can be set to select a wavelength/pixel. The wavelength field will automatically find the nearest wavelength that exists (e.g. inputting `790.4` will automatically correct to `790.423` and display the graph at that wavelength). 
+
+### Voltage-transmission (top graph)
+![top graph](/assets/88857710/0c523798-4e0f-403c-b6f2-4d63278a5a19)
+
+Displays the voltage-transmission information at the specified wavelength. 
   - Labview graph palette (bottom left): used to manipulate the graph, such as zooming in/out, panning, etc. (see online LabView documentation).
   - X-scrollbar (bottom): for navigating the x-axis when zoomed in.
   - Plot selector (bottom right): select desired graphs to display. The "raw" graph is the raw transmission (which is globally normalized to fit in the display), the "denoised" graph is the result of the rolling average, and the "normalized" graph is the result of amplitude and offset deviation correction.
-  - Cursors (on graph, top right): The yellow vertical lines indicate locations in which zeroes are found. This may be convenient for troubleshooting errors. Detailed information is given in the cursor palette in the top right. 
+  - Cursors: The yellow vertical lines indicate locations in which zeroes are found. This may be convenient for troubleshooting errors. Detailed information is given in the cursor palette in the top right. 
 For wavelengths outside the calibrated range, the transmission will default to a line, but the phase output is actual.
-- Extracted data (bottom graph): Select data to see using the tab switcher. The LabView graph palette is available in the bottom left, and the x-scrollbar is available when zoomed in.
+
+### Extracted data (bottom graph)
+![bottom graphs](/assets/88857710/4e4889a4-85fa-4566-8e4e-9fe7516dfc71)
+
+Select data to see using the tab switcher. The LabView graph palette is available in the bottom left, and the x-scrollbar is available when zoomed in.
   - Output phase: voltage-phase information (to be) written into the calibration file. This will reflect all processing, including error correction.
   - Raw phase: voltage-phase information retrieved before error correction.
   - Amplitude: the retrieved amplitude deviation of the sinusoid as a function of voltage. This is corrected for in the normalization process.
   - Offset: the retrieved offset deviation of the sinusoid as a function of voltage. This is corrected for in the normalization process.
 
 ## Raw transmission indicator
-Displays the raw transmission data that was collected as an intensity graph. 
+![intensity graph](/assets/88857710/73d8ed7b-9902-4bd7-982a-6912050203f2)
+
+Displays the raw transmission data that was collected as an intensity graph. The LabView graph palette is available in the bottom left, and the x-scrollbar is available when zoomed in. The intensity scale can be set to fit the range of the data.
 - Cursors: The yellow and red cursor bound the range which is calibrated. Relative to the red cursor, the yellow cursor should be in the bottom-left.
   - Yellow: Marks minimum voltage and wavelength.
   - Red: Marks maximum voltage and wavelength.
