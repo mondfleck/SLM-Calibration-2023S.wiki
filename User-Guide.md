@@ -6,14 +6,19 @@
 
 
 # Interface
-## Run panel
-### Processing (img)
-- Process: (img)
-Process data. Press after options are set in the options panel.
-- Quit: (img)Quit the program when execution is finished and output is as desired.
-- Task indicator: (img) Indicates current task running.
+![Front panel](/assets/88857710/a193d2ae-1c7a-4882-a7fc-a8b94afc2b81)
+## Run panel 
+![Run panel](/assets/88857710/35e8c1c6-c9f0-4020-8d37-71dc91634974) ![Running](/assets/88857710/257fbd54-1355-45d1-87c5-e43b52229729) ![Saved](/assets/88857710/0ab9504f-a775-4389-a0ab-12b65c3308ee)
+
+
+
+### Processing
+
+- Process: Process data. Press after options are set in the options panel.
+- Quit: Quit the program when execution is finished and output is as desired.
+- Task indicator (bottom): Indicates current task running.
 ### Save calibration file
-- Save control: The program can save the calibrated voltage-phase curves for each SLM pixel into a file. Press to write output to file. It is recommended to check that there are no errors in the voltage-phase graphs (discontinuities, sudden jumps) before pressing this button.
+- Save control: The program can save the calibrated voltage-phase curves for each SLM pixel into a file. Toggle to write output to file. It is recommended to check that there are no errors in the voltage-phase graphs (discontinuities, sudden jumps) before enabling save.
 - Saved indicator: Lights up when calibration file is finished saving.
 
 ## Options panel (img, red box around tabs)
