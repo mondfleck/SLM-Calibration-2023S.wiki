@@ -31,6 +31,7 @@ Changes to any settings in the options pane are not reflected until data is repr
 ## Options panel
 ### File
 ![file](/assets/88857710/11b74354-9b91-4417-b49b-b6a25e2f7d46)
+
 See Program Documentation for file format requirements and specifications. 
 - Import
   - Spectra folder: Select folder containing collected spectrum data.
