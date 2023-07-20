@@ -6,7 +6,8 @@ Changes to any settings in the options pane are not reflected until data is repr
 # Operation
 Program file structure, how to open, data collection before, etc.
 If want to use different data collection method, see file format requirements in documentation...
-What program does at a high level.
+What program does at a high level. How it is meant to be used.
+
 
 # Interface
 ![Front panel](/assets/88857710/a193d2ae-1c7a-4882-a7fc-a8b94afc2b81)
@@ -33,7 +34,7 @@ What program does at a high level.
 ### File
 ![file](/assets/88857710/11b74354-9b91-4417-b49b-b6a25e2f7d46)
 
-See Program Documentation for file format requirements and specifications. 
+See [Compatibility details] for file format requirements and specifications. 
 - Import
   - Spectra folder: Select folder containing collected spectrum data.
   - Voltage file: Select file containing voltage data.
