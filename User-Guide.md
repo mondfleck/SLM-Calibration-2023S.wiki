@@ -6,6 +6,7 @@ Changes to any settings in the options pane are not reflected until data is repr
 # Operation
 Program file structure, how to open, data collection before, etc.
 If want to use different data collection method, see file format requirements in documentation...
+What program does at a high level.
 
 # Interface
 ![Front panel](/assets/88857710/a193d2ae-1c7a-4882-a7fc-a8b94afc2b81)
@@ -21,7 +22,7 @@ If want to use different data collection method, see file format requirements in
 
 ### Processing
 
-- Process: Process data. Press after options are set in the options panel.
+- Process: Process data. Press after options are set in the options panel. May be pressed again to rerun after processing is finished.
 - Quit: Quit the program when execution is finished and output is as desired.
 - Task indicator (bottom): Indicates current task running.
 ### Save calibration file
