@@ -5,7 +5,7 @@ Changes to any settings in the options pane are not reflected until data is repr
 
 # Operation
 Program file structure, how to open, data collection before, etc.
-
+If want to use different data collection method, see file format requirements in documentation...
 
 # Interface
 ![Front panel](/assets/88857710/a193d2ae-1c7a-4882-a7fc-a8b94afc2b81)
