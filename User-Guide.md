@@ -38,7 +38,7 @@ See Program Documentation for file format requirements and specifications.
   - Voltage file: Select file containing voltage data.
 - Export
   - Calibration folder: Select folder to save calibration output.
-  - Filename: Calibration output filename. It is recommended to specify which mask is being calibrated.
+  - Filename: Calibration output filename. It is recommended to specify which mask is being calibrated. If the field is left blank, the default filename will be `calibration_yymmdd-HHMMSS.txt`.
 
 ### Pixel
 ![pixel](/assets/88857710/5c797b22-3b28-4d3d-b337-0746d7db6e2f)
