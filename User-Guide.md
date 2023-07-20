@@ -23,7 +23,7 @@
 - Quit: Quit the program when execution is finished and output is as desired.
 - Task indicator (bottom): Indicates current task running.
 ### Save calibration file
-- Save control: The program can save the calibrated voltage-phase curves for each SLM pixel into a file. Toggle to write output to file. It is recommended to check that there are no errors in the voltage-phase graphs (discontinuities, sudden jumps) before enabling save.
+- Save toggle: The program can save the calibrated voltage-phase curves for each SLM pixel into a file. Toggle to write output to file. It is recommended to check that there are no errors in the voltage-phase graphs (discontinuities, sudden jumps) before enabling save.
 - Saved indicator: Lights up when calibration file is finished saving.
 
 ## Options panel (img, red box around tabs)
