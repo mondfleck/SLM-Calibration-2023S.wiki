@@ -1,19 +1,20 @@
-# Summary
-... explain how to collect and process data.
+# Overview
+This program performs phase-voltage calibrations for a dual-mask SLM in a 4f pulse shaper setup for all independently controllable pixels. These pixels correspond to different wavelengths in the spectrum of the beam, which have slightly different sigmoid-shaped phase-voltage profiles. For the specific SLM device used, the phase spanned a range of ~8.5π radians.
 
-Changes to any settings in the options pane are not reflected until data is reprocessed.
-## Required files
+## Deployment
+The folder containing the program has the main program `generate_calibration_lookup.vi` and a folder of necessary subVIs (LabView subroutines). It is recommended to create a shortcut to the main program (**with version information**) in the parent folder for easier access. The shortcut must be made on-device because Windows does not support relative paths in shortcuts. 
+
+## Required data
 - Spectra folder: Folder containing all recorded spectrum files, one file for each voltage.
 - Voltage file: File containing all voltages, every entry corresponding with a file in the spectra folder.
 ## Output file
-- Calibration file: //todo
+- Calibration file: File containing phase-voltage-wavelength and pixel-wavelength calibrations. 
 
 # Operation
-Program file structure, how to open, data collection before, etc.
-What program does at a high level. How it is meant to be used.
-to calibrate master mask, keep slave constant and scan master etc. 
+To calibrate a dual-mask SLM, this program should be used to generate calibration files for each of the two masks. Data collection for calibrating a mask is done by recording the spectra out of the 4f pulse shaper as the voltages on the mask being calibrated are scanned across the intended calibration range. The voltages on the other mask should be held steady. 
+To obtain the pixel-wavelength calibration, choose two pixels to calibrate and empirically set the voltage for each pixel so that the light there is effectively blocked. The spectrum should drop at the corresponding wavelength on the spectrometer.
 
-Follow the process below to calibrate a SLM mask.
+Follow the process below to generate a calibration for one SLM mask.
 
 ```mermaid
 flowchart LR;
@@ -30,7 +31,7 @@ flowchart LR;
 - Check for errors
     - Use [status indicators](#status-ribbon)
     - Manually check [graphs](#graph-panel) at all wavelengths, especially the [output phase](#extracted-data-bottom-graph)
-- Adjust [settings](#options-panel)
+- Adjust [settings](#options-panel). Note that changes to any settings in the options pane are not reflected until data is reprocessed.
 - [Set filename & location](#file) and [save file](#save-calibration-file)
 
 # Interface
