@@ -2,7 +2,7 @@
 This program performs phase-voltage calibrations for a dual-mask SLM in a 4f pulse shaper setup for all independently controllable pixels. These pixels correspond to different wavelengths in the spectrum of the beam, which have slightly different sigmoid-shaped phase-voltage profiles. For the specific SLM device used, the phase spanned a range of ~8.5π radians.
 
 ## Deployment
-The folder containing the program has the main program `generate_calibration_lookup.vi` and a folder of necessary subVIs (LabView subroutines). It is recommended to create a shortcut to the main program (**with version information**) in the parent folder for easier access. The shortcut must be made on-device because Windows does not support relative paths in shortcuts. 
+The program folder contains the main program `generate_calibration_lookup.vi` and a folder of necessary subVIs (LabView subroutines). It is recommended to create a shortcut to the main program (**with version information**) in the parent folder for easier access. The shortcut must be made on-device because Windows does not support relative paths in shortcuts. 
 
 ## Required data
 - Spectra folder: Folder containing all recorded spectrum files, one file for each voltage.
