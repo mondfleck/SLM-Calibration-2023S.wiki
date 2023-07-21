@@ -21,7 +21,8 @@ flowchart LR;
     id2 --> id3{Errors present?};
     id3 --Yes--> id4(Adjust settings);
     id4 -->id2;
-    id3 --No--> id5(Locate, name and save calibration file)
+    id3 --No--> id5(Save calibration file)
+    id5 --> END
 ```
 
 # Interface
