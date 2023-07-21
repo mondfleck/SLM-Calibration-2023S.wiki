@@ -2,6 +2,11 @@
 ... explain how to collect and process data.
 
 Changes to any settings in the options pane are not reflected until data is reprocessed.
+## Required files
+- Spectra folder: Folder containing all recorded spectrum files, one file for each voltage.
+- Voltage file: File containing all voltages, every entry corresponding with a file in the spectra folder.
+## Output file
+- Calibration file: //todo
 
 # Operation
 Program file structure, how to open, data collection before, etc.
@@ -125,4 +130,34 @@ Displays the raw transmission data that was collected as an intensity graph. The
   - Blue: Marks wavelength of the voltage-transmission trace being viewed in the graph panel.
 
 # Compatibility
+This program was developed in tandem with the SLM Mask Apply programs developed by Shroyon at the Ultrafast Coherent Control Group at UBC. It is compatible with previously developed data collection programs by Katarina and hardware interfacing by Ian.
+
+## File format
+All read and written files are tab-delimited text (`.txt`) files (note that Windows may mark them with `.xls` extension if they have been opened using Excel, which does not affect functionality). Tab-delimited files have column separators represented by the `\t` (tab) character, and rows separated by the '\n' (newline) character. This allows the files to be interpreted as a two-dimensional table, which can be easily viewed by opening the file in Excel. The formatting of each file is listed below (row and column headers not present in file). 
+
+- Spectrum files
+
+|       |    col_0   |    col_1     |
+|-------|------------|--------------|
+| row_0 |wavelength_0|transmission_0|
+|   ⋮   |    ⋮       |      ⋮       |
+| row_n |wavelength_n|transmission_n|
+
+- Voltage file
+
+|       |    col_0   |   col_1   | ...| col_m   |
+|-------|------------|-----------|----|---------|
+| row_0 |voltage_0   |voltage_1  | ...|voltage_m|
+
+- Calibration file (zeroes for padding)
+
+|       |    col_0   |   col_1       | ...| col_n         |
+|-------|------------|------------   |----|------------   |
+| row_0 |     0      |pixel_0        | ...|pixel_n        |
+| row_1 |     0      |wavelength_0   | ...|wavelength_n   |
+| row_2 |voltage_0   |phase(wl_0,v_0)| ...|phase(wl_n,v_0)|
+|  ⋮    |  ⋮          |     ⋮         |  ⋮ |      ⋮         |
+| row_m |voltage_m   |phase(wl_0,v_m)| ...|phase(wl_n,v_m)|
+
+
 
