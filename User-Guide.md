@@ -160,31 +160,31 @@ All read and written files are tab-delimited text (`.txt`) files (note that Wind
 
 - Spectrum files
 
-|        |    col_0     |     col_1      |
-|--------|--------------|----------------|
-| row_0  |wavelength_0  |transmission_0  |
-| row_1  |wavelength_1  |transmission_1  |
-| row_2  |wavelength_2  |transmission_2  |
-| row_3  |wavelength_3  |transmission_3  |
-|   ⋮    |    ⋮          |        ⋮       |
-| row_n-1|wavelength_n-1|transmission_n-1|
-| row_n  |wavelength_n  |transmission_n  |
+|           |    col_0     |     col_1      |
+|-----------|--------------|----------------|
+| **row_0** |wavelength_0  |transmission_0  |
+| **row_1** |wavelength_1  |transmission_1  |
+| **row_2** |wavelength_2  |transmission_2  |
+| **row_3** |wavelength_3  |transmission_3  |
+|   ⋮       |    ⋮          |        ⋮       |
+|**row_n-1**|wavelength_n-1|transmission_n-1|
+|**row_n**  |wavelength_n  |transmission_n  |
 
 - Voltage file
 
-|       |    col_0   |   col_1   | ...| col_m   |
-|-------|------------|-----------|----|---------|
-| row_0 |voltage_0   |voltage_1  | ...|voltage_m|
+|         |    col_0   |   col_1   | ...| col_m   |
+|---------|------------|-----------|----|---------|
+|**row_0**|voltage_0   |voltage_1  | ...|voltage_m|
 
 - Calibration file (zeroes for padding)
 
-|       |    col_0   |   col_1       | ...| col_n         |
-|-------|------------|------------   |----|------------   |
-| row_0 |     0      |pixel_0        | ...|pixel_n        |
-| row_1 |     0      |wavelength_0   | ...|wavelength_n   |
-| row_2 |voltage_0   |phase(wl_0,v_0)| ...|phase(wl_n,v_0)|
-|  ⋮    |  ⋮          |     ⋮         |  ⋮ |      ⋮         |
-| row_m |voltage_m   |phase(wl_0,v_m)| ...|phase(wl_n,v_m)|
+|         |    col_0   |   col_1       | ...| col_n         |
+|---------|------------|------------   |----|------------   |
+|**row_0**|     0      |pixel_0        | ...|pixel_n        |
+|**row_1**|     0      |wavelength_0   | ...|wavelength_n   |
+|**row_2**|voltage_0   |phase(wl_0,v_0)| ...|phase(wl_n,v_0)|
+|  ⋮      |  ⋮          |     ⋮         |  ⋮ |      ⋮         |
+|**row_m**|voltage_m   |phase(wl_0,v_m)| ...|phase(wl_n,v_m)|
 
 
 
