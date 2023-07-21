@@ -11,6 +11,20 @@ Changes to any settings in the options pane are not reflected until data is repr
 # Operation
 Program file structure, how to open, data collection before, etc.
 What program does at a high level. How it is meant to be used.
+to calibrate master mask, keep slave constant and scan master etc. 
+The process for generating a calibration file is as follows:
+
+```mermaid
+flowchart TD;
+    START -->id1(Load spectra and voltage files);
+```
+
+1. Load spectra and voltage files
+2. Run processing
+3. Check for errors
+4. Adjust settings
+5. Repeat 2-5 for a good calibration
+6. 
 
 
 # Interface
@@ -133,7 +147,7 @@ Displays the raw transmission data that was collected as an intensity graph. The
 This program was developed in tandem with the SLM Mask Apply programs developed by Shroyon at the Ultrafast Coherent Control Group at UBC. It is compatible with previously developed data collection programs by Katarina and hardware interfacing by Ian.
 
 ## File format
-All read and written files are tab-delimited text (`.txt`) files (note that Windows may mark them with `.xls` extension if they have been opened using Excel, which does not affect functionality). Tab-delimited files have column separators represented by the `\t` (tab) character, and rows separated by the '\n' (newline) character. This allows the files to be interpreted as a two-dimensional table, which can be easily viewed by opening the file in Excel. The formatting of each file is listed below (row and column headers not present in file). 
+All read and written files are tab-delimited text (`.txt`) files (note that Windows may mark them with `.xls` extension if they have been opened using Excel, which does not affect functionality). Tab-delimited files have column separators represented by the `\t` (tab) character, and rows separated by the `\n` (newline) character. This allows the files to be interpreted as a two-dimensional table, which can be easily viewed by opening the file in Excel. The formatting of each file is listed below (row and column headers not present in file). 
 
 - Spectrum files
 
