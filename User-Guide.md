@@ -29,9 +29,9 @@ flowchart LR;
 - [Run processing](#process-data)
 - Check for errors
     - Use [status indicators](#status-ribbon)
-    - Manually check [graphs](#graph-panel) at all wavelengths, especially the [output phase](#extracted-data-(bottom-graph))
+    - Manually check [graphs](#graph-panel) at all wavelengths, especially the [output phase](#extracted-data-bottom-graph)
 - Adjust [settings](#options-panel)
-- [Save file](#save-calibration-file) (after [setting filename & location](#file))
+- [Set filename & location](#file) and [save file](#save-calibration-file)
 
 # Interface
 ![Front panel](/assets/88857710/a193d2ae-1c7a-4882-a7fc-a8b94afc2b81)
