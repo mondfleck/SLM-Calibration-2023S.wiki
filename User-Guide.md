@@ -25,7 +25,13 @@ flowchart LR;
     id3 --No--> id5(Save calibration file)
     id5 --> END
 ```
-- [Load files](#Interface)
+- [Load files](#file)
+- [Run processing](#process-data)
+- Check for errors
+    - Use [status indicators](#status-ribbon)
+    - Manually check [graphs](#graph-panel) at all wavelengths, especially the [output phase](#extracted-data-(bottom-graph))
+- Adjust [settings](#options-panel)
+- [Save file](#save-calibration-file) (after [setting filename & location](#file))
 
 # Interface
 ![Front panel](/assets/88857710/a193d2ae-1c7a-4882-a7fc-a8b94afc2b81)
@@ -39,7 +45,7 @@ flowchart LR;
 </span>
 
 
-### Processing
+### Process data
 
 - Process: Process data. Press after options are set in the options panel. May be pressed again to rerun after processing is finished.
 - Quit: Quit the program when execution is finished and output is as desired.
@@ -109,7 +115,7 @@ Information corresponding to errors indicated in the status ribbon.
 ## Graph panel
 ![graphs](/assets/88857710/5d385265-e2ef-4269-8ba2-9100e1a48a57)
 
-Displays graphical information at a certain wavelength/SLM pixel. The vertical scrollbar (right) can be used to scroll through all wavelengths.
+Displays graphical information at a certain wavelength/SLM pixel. The vertical scrollbar (right) can be used to scroll through all wavelengths. Note that the scrollbar/changing wavelengths only work after data is processed and program is still running (don't press quit yet!).
 ### View ribbon
 ![view ribbon](https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/aec07ba6-eb11-4810-bc5c-c0e2469b282b)
 
@@ -118,7 +124,8 @@ Indicates the wavelength and SLM pixel for which the graphs are displayed. Eithe
 ### Voltage-transmission (top graph)
 ![top graph](/assets/88857710/0c523798-4e0f-403c-b6f2-4d63278a5a19)
 
-Displays the voltage-transmission information at the specified wavelength. 
+Displays the voltage-transmission information at the specified wavelength/pixel. Use vertical scrollbar or [view ribbon](#view-ribbon) to change wavelength displayed. 
+ 
   - Labview graph palette (bottom left): used to manipulate the graph, such as zooming in/out, panning, etc. (see online LabView documentation).
   - X-scrollbar (bottom): for navigating the x-axis when zoomed in.
   - Plot selector (bottom right): select desired graphs to display. The "raw" graph is the raw transmission (which is globally normalized to fit in the display), the "denoised" graph is the result of the rolling average, and the "normalized" graph is the result of amplitude and offset deviation correction.
@@ -127,6 +134,7 @@ For wavelengths outside the calibrated range, the transmission will default to a
 
 ### Extracted data (bottom graph)
 ![bottom graphs](/assets/88857710/4e4889a4-85fa-4566-8e4e-9fe7516dfc71)
+Displays extracted data at the specified wavelength/pixel. Use vertical scrollbar or [view ribbon](#view-ribbon) to change wavelength displayed. 
 
 Select data to see using the tab switcher. The LabView graph palette is available in the bottom left, and the x-scrollbar is available when zoomed in.
   - Output phase: voltage-phase information (to be) written into the calibration file. This will reflect all processing, including error correction.
