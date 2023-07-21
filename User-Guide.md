@@ -12,20 +12,17 @@ Changes to any settings in the options pane are not reflected until data is repr
 Program file structure, how to open, data collection before, etc.
 What program does at a high level. How it is meant to be used.
 to calibrate master mask, keep slave constant and scan master etc. 
-The process for generating a calibration file is as follows:
+Follow the process below to generate a good calibration file. (flowchart may not render correctly in some browsers)
 
 ```mermaid
-flowchart TD;
+flowchart LR;
     START -->id1(Load spectra and voltage files);
+    id1 --> id2(Run processing);
+    id2 --> id3{Errors present?};
+    id3 --Yes--> id4(Adjust settings);
+    id4 -->id2;
+    id3 --No--> id5(Locate, name and save calibration file)
 ```
-
-1. Load spectra and voltage files
-2. Run processing
-3. Check for errors
-4. Adjust settings
-5. Repeat 2-5 for a good calibration
-6. 
-
 
 # Interface
 ![Front panel](/assets/88857710/a193d2ae-1c7a-4882-a7fc-a8b94afc2b81)
