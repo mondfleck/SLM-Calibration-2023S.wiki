@@ -12,7 +12,7 @@ Changes to any settings in the options pane are not reflected until data is repr
 Program file structure, how to open, data collection before, etc.
 What program does at a high level. How it is meant to be used.
 to calibrate master mask, keep slave constant and scan master etc. 
-Follow the process below to generate a good calibration file. (flowchart may not render correctly in some browsers)
+Follow the process below to generate a good calibration file.
 
 ```mermaid
 flowchart LR;
