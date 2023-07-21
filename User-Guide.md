@@ -18,13 +18,13 @@ Follow the process below to generate a calibration for one SLM mask.
 
 ```mermaid
 flowchart LR;
-    START -->id1(Load spectra and voltage files);
-    id1 --> id2(Run processing);
+    A(START) -->id1[Load spectra and voltage files];
+    id1 --> id2[Run processing];
     id2 --> id3{Errors present?};
-    id3 --Yes--> id4(Adjust settings);
+    id3 --Yes--> id4[Adjust settings];
     id4 -->id2;
-    id3 --No--> id5(Save calibration file)
-    id5 --> END
+    id3 --No--> id5[Save calibration file]
+    id5 --> B(END)
 ```
 - [Load files](#file)
 - [Run processing](#process-data)
