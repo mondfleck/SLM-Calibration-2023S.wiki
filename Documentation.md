@@ -1,44 +1,48 @@
-Version: 2.4
+Version 2.3
 
 # Architecture
 
-## Components (low to high granularity)
-<p width=40>
-- generate_calibration_lookup_2.3
-- DS_transmissions
-- DS_WLs
-- denoise
-- global_normalize
-- trunc_voltages
-- local_normalize
-- spectra_voltage_read_txt
-- phase_write_txt
-- post_processing
-- recover_phase
-- intensity_cursorHandler
-</p>
+## Components (descending level)
 
-- intensity_scaleHandler
-- pixel_select_handler
-- local_normalize_single
-- boxcar_rolling_mean
-- splice_intelligent_normalized_2.0
-- graph_cursor
-- Check File Path 2012 NIVerified
-- stitch_constant
-- stitch
-- find_nearest
-- constant_function
-- cosine_sigmoid
-- flat_top_hann_window
-- raised_cos_sigmoid
-- REFS
+<ul>
+<li> generate_calibration_lookup_2.3 </li>
+<li> DS_transmissions </li>
+<li> DS_WLs </li>
+<li> denoise </li>
+<li> global_normalize </li>
+<li> trunc_voltages </li>
+<li> local_normalize </li>
+<li> spectra_voltage_read_txt </li>
+<li> phase_write_txt </li>
+<li> post_processing </li>
+<li> recover_phase </li>
+<li> intensity_cursorHandler </li>
+<li> intensity_scaleHandler
+<li> pixel_select_handler
+<li> local_normalize_single
+<li> boxcar_rolling_mean
+<li> splice_intelligent_normalized_2.0
+<li> graph_cursor
+<li> Check File Path 2012 NIVerified
+<li> stitch_constant
+<li> stitch
+<li> find_nearest
+<li> constant_function
+<li> cosine_sigmoid
+<li> flat_top_hann_window
+<li> raised_cos_sigmoid
+<li> REFS
+</ul>
 
 
 ## Dependencies and data flow
 Data flow diagram:
 
 
+```mermaid
+
+
+```
 ## Implementation details
 
 one blurb for each VI. requires, modifies, effects, etc. model after method documentation in libraries
