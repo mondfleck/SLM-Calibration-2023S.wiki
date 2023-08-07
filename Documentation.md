@@ -40,7 +40,7 @@ Data flow diagram:
 
 
 ```mermaid
-
+       A --> B
 
 ```
 ## Implementation details
