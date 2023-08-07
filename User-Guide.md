@@ -17,7 +17,7 @@ To obtain the pixel-wavelength calibration, choose two pixels to calibrate and e
 Follow the process below to generate a calibration for one SLM mask.
 
 ```mermaid
-flowchart LR;
+flowchart TD;
     A(START) -->id1[Load spectra and voltage files];
     id1 --> id2[Run processing];
     id2 --> id3{Errors present?};
