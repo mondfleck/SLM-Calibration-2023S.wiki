@@ -40,7 +40,8 @@ Data flow diagram:
 
 
 ```mermaid
-       A --> B
+flowchart LR;
+       A --> B;
 
 ```
 ## Implementation details
