@@ -4,45 +4,43 @@ Version 2.3
 
 ## Components (descending level)
 
-<ul>
-<li> generate_calibration_lookup_2.3 </li>
-<li> DS_transmissions </li>
-<li> DS_WLs </li>
-<li> denoise </li>
-<li> global_normalize </li>
-<li> trunc_voltages </li>
-<li> local_normalize </li>
-<li> spectra_voltage_read_txt </li>
-<li> phase_write_txt </li>
-<li> post_processing </li>
-<li> recover_phase </li>
-<li> intensity_cursorHandler </li>
-<li> intensity_scaleHandler
-<li> pixel_select_handler
-<li> local_normalize_single
-<li> boxcar_rolling_mean
-<li> splice_intelligent_normalized_2.0
-<li> graph_cursor
-<li> Check File Path 2012 NIVerified
-<li> stitch_constant
-<li> stitch
-<li> find_nearest
-<li> constant_function
-<li> cosine_sigmoid
-<li> flat_top_hann_window
-<li> raised_cos_sigmoid
-<li> REFS
-</ul>
+<table>
+<tr> <th> name (_.vi) </th> <th> icon </th> <th> description </th> </tr>
+<tr> <td> generate_calibration_lookup_2.3 </td> </tr>
+<tr> <td> DS_transmissions </td> </tr>
+<tr> <td> DS_WLs </td> </tr>
+<tr> <td> denoise </td> </tr>
+<tr> <td> global_normalize </td> </tr>
+<tr> <td> trunc_voltages </td> </tr>
+<tr> <td> local_normalize </td> </tr>
+<tr> <td> spectra_voltage_read_txt </td> </tr>
+<tr> <td> phase_write_txt </td> </tr>
+<tr> <td> post_processing </td> </tr>
+<tr> <td> recover_phase </td> </tr>
+<tr> <td> intensity_cursorHandler </td> </tr>
+<tr> <td> intensity_scaleHandler </td> </tr>
+<tr> <td> pixel_select_handler </td> </tr>
+<tr> <td> local_normalize_single </td> </tr>
+<tr> <td> boxcar_rolling_mean </td> </tr>
+<tr> <td> splice_intelligent_normalized_2.0 </td> </tr>
+<tr> <td> graph_cursor </td> </tr>
+<tr> <td> Check File Path 2012 NIVerified </td> </tr>
+<tr> <td> stitch_constant </td> </tr>
+<tr> <td> stitch </td> </tr>
+<tr> <td> find_nearest </td> </tr>
+<tr> <td> constant_function </td> </tr>
+<tr> <td> cosine_sigmoid </td> </tr>
+<tr> <td> flat_top_hann_window </td> </tr>
+<tr> <td> raised_cos_sigmoid </td> </tr>
+<tr> <td> REFS </td> </tr>
+</table>
 
-
-## Dependencies and data flow
-Data flow diagram:
-
+## Dependencies
 
 ```mermaid
-flowchart LR;
-       A --> B;
-
+flowchart TD;
+        A(generate_calibration) --calls--> B(DS_transmissions);
+        A --> C(asdf);
 ```
 ## Implementation details
 
