@@ -57,4 +57,5 @@ one on globals
 
 # Data model
 
+<img width="450" alt="Screenshot 2023-08-09 at 10 07 49 AM" src="https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/5a8d71ec-f8fc-4eae-b45a-2f5af844eec3">
 
