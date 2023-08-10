@@ -1,5 +1,5 @@
 # Overview
-This program performs phase-voltage calibrations of a dual-mask SLM in a 4f pulse shaper setup, enabling precise phase and amplitude modulation of a laser pulse. It is capable of programmatically calibrating the phase across a range of ~8.5π radians. 
+This program performs phase-voltage calibrations of a dual-mask SLM in a 4f pulse shaper setup, enabling precise phase and amplitude modulation of a laser pulse. It is capable of programmatically calibrating the phase for each mask across a range of ~8.5π radians. 
 
 ## Deployment
 The program folder contains the main program `generate_calibration_lookup_[version].vi` and a folder of necessary subVIs (LabView subroutines). It is recommended to create a shortcut to the main program (**with version information**) in the parent folder for easier access. The shortcut must be made on-device because Windows does not support relative paths in shortcuts. 
