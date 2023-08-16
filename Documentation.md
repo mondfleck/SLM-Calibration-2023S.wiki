@@ -11,8 +11,7 @@ Version 2.3
 </tr>
 <tr> <td> DS_WLs </td> <td> <img src="/assets/88857710/f8a157fb-6e0f-4f42-8e9a-cebb1d3f1276"> </td> </tr>
 <tr> <td> denoise </td> <td> <img src="/assets/88857710/af6861da-8723-46e8-8a3c-30f5febb747d"> </td> </tr>
-<tr> <td> global_normalize </td> <td> <img src="/assets/88857710/af6861da-8723-46e8-8a3c-30f5febb747d"> </td> </tr>
-![global normalize](https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/22c7979a-5588-498c-9cb1-0622649a1e16)
+<tr> <td> global_normalize </td> <td> <img src="/assets/88857710/22c7979a-5588-498c-9cb1-0622649a1e16"> </td> </tr>
 
 <tr> <td> trunc_voltages </td> <td> <img src="/assets/88857710/52d48c21-af5b-4208-934b-329b2aa9f8b6"> </td> </tr>
 
