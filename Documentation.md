@@ -7,7 +7,7 @@ Version 2.3
 <table>
 <tr> <th> id </th> <th> name (_.vi) </th> <th> icon </th> <th> description </th> </tr>
 
-<tr> <td> 0 </td> <td> generate_calibration_lookup_2.3 </td> <td> ----- </td> <td> Main program. Built-in user interface. Not configured for calling. </td> </tr>
+<tr> <td> 0 </td> <td> generate_calibration_lookup_2.3 </td> <td align="center"> -- </td> <td> Main program. Built-in user interface. Not configured for calling. </td> </tr>
 
 <tr> <td> 1 </td> <td> DS_transmissions </td> <td> <img src="/assets/88857710/94a46def-736e-40e8-912b-6b44319a7059"> </td> <td> Downsamples transmissions (2d array) to specified wavelength values using linear interpolation. </td>
 </tr>
@@ -68,11 +68,52 @@ Version 2.3
 
 ```mermaid
 flowchart TD;
-0(generate_calibration) -. calls .-> 1(DS_transmissions);
 0 -.-> 2(DS_WLs);
-0 -.-> 3(denoise);
+0 -.-> 10(recover_phase);
+0 -.-> 6(local_normalize);
+0 -.-> 7(spectra_voltage_read_txt);
 0 -.-> 4(global_normalize);
+0 -.-> 12(intensity_scaleHandler);
+0 -.-> 3(denoise);
+0 -.-> 8(phase_write_txt);
+0 -.-> 11(intensity_cursorHandler);
+0 -.-> 13(pixel_select_handler);
+0 -.-> 5(trunc_voltages);
+0 -.-> 9(post_processing);
+0(generate_calibration) -. calls .-> 1(DS_transmissions);
 
+1 -.-> 21;
+3 -..-> 26;
+3 -.-> 15(boxcar_rolling_mean);
+4 -..-> 26;
+5 -.-> 21;
+6 -.-> 14(local_normalize_single);
+6 -..-> 26;
+7 -..-> 26;
+8 -..-> 26;
+8 -.-> 18(Check File Path 2012 NIVerified);
+9 -.-> 21;
+11 -..-> 26;
+11 -.-> 17(graph_cursor);
+12 -..-> 26;
+
+14 -.-> 16(splice_intelligent_normalized_2.0);
+14 -.-> 19(stitch_constant);
+13 -.-> 17;
+13 -..-> 26;
+13 -.-> 21;
+
+19 -.-> 22(constant_function);
+19 -.-> 20(stitch);
+
+20 -.-> 24(flat_top_hann_window);
+20 -.-> 23(cosine_sigmoid);
+
+21(find_nearest);
+
+23 -.-> 25(raised_cos_sigmoid);
+24 -.-> 25(raised_cos_sigmoid);
+26(REFS);
 ```
 ## Implementation details
 
