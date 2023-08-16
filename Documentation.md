@@ -31,17 +31,13 @@ Version 2.3
 
 <tr> <td> pixel_select_handler </td> <td> <img src="/assets/88857710/eae884d0-c33f-4d95-9389-6e6215eb98f0"> </td> </tr>
 
-<tr> <td> local_normalize_single </td> <td> <img src="/assets/88857710/"> </td> </tr>
-![local norm sniglwe](https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/badb6019-aee5-4d66-b845-6d32d7fa423c)
+<tr> <td> local_normalize_single </td> <td> <img src="/assets/88857710/badb6019-aee5-4d66-b845-6d32d7fa423c"> </td> </tr>
 
-<tr> <td> boxcar_rolling_mean </td> <td> <img src="/assets/88857710/"> </td> </tr>
-![roll mean](https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/db5d6493-0078-4eff-801c-e0b69d1bb3c5)
+<tr> <td> boxcar_rolling_mean </td> <td> <img src="/assets/88857710/db5d6493-0078-4eff-801c-e0b69d1bb3c5"> </td> </tr>
 
-<tr> <td> splice_intelligent_normalized_2.0 </td> <td> <img src="/assets/88857710/"> </td> </tr>
-![smart spllice](https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/d2879416-de92-41e1-b863-193502535833)
+<tr> <td> splice_intelligent_normalized_2.0 </td> <td> <img src="/assets/88857710/d2879416-de92-41e1-b863-193502535833"> </td> </tr>
 
-<tr> <td> graph_cursor </td> <td> <img src="/assets/88857710/"> </td> </tr>
-![graph cursor](https://github.com/mondfleck/SLM-Calibration-2023S/assets/88857710/bf0692b4-4d12-4993-b83d-feb434872740)
+<tr> <td> graph_cursor </td> <td> <img src="/assets/88857710/bf0692b4-4d12-4993-b83d-feb434872740"> </td> </tr>
 
 <tr> <td> Check File Path 2012 NIVerified </td> <td> <img src="/assets/88857710/f0ef835b-409c-4f6c-b19f-e8e2d0e8d84f"> </td> </tr>
 
@@ -53,7 +49,7 @@ Version 2.3
 
 <tr> <td> constant_function </td> <td> <img src="/assets/88857710/f8bffeb8-b159-49ac-86bb-01c5a3f6139f"> </td> </tr>
 
-<tr> <td> cosine_sigmoid </td> <td> <img src="/assets/88857710/88857710/5f49af85-24e6-4315-99f6-2f7cd9bea312"> </td> </tr>
+<tr> <td> cosine_sigmoid </td> <td> <img src="/assets/88857710/3b4badae-36e5-46a7-8424-4798e3189425"> </td> </tr>
 
 <tr> <td> flat_top_hann_window </td> <td> <img src="/assets/88857710/5015081d-b510-4ca8-9e10-d6187be38ac6"> </td> </tr>
 
