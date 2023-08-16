@@ -42,7 +42,7 @@ Version 2.3
 <tr> <td> constant_function </td> </tr>
 <tr> <td> cosine_sigmoid </td> </tr>
 <tr> <td> flat_top_hann_window </td> </tr>
-<tr> <td> raised_cos_sigmoid </td> <td> </td> <td> Computes raised cosine sigmoid at `x` </td> </tr>
+<tr> <td> raised_cos_sigmoid </td> <td> </td> <td> Computes raised cosine sigmoid at <code>x</code> </td> </tr>
 <tr> <td> REFS </td> </tr>
 </table>
 
