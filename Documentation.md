@@ -9,7 +9,7 @@ Version 2.3
 
 <tr> <td> 0 </td> <td> generate_calibration_lookup_2.3 </td> <td align="center"> -- </td> <td> Main program. Built-in user interface. </td> </tr>
 
-<tr> <td> 1 </td> <td> DS_transmissions </td> <td> <img width="10px" src="/assets/88857710/94a46def-736e-40e8-912b-6b44319a7059"> </td> <td> Downsamples transmissions (2d array) to specified wavelength values using linear interpolation. </td>
+<tr> <td> 1 </td> <td> DS_transmissions </td> <td> <img width="100px" src="/assets/88857710/94a46def-736e-40e8-912b-6b44319a7059"> </td> <td> Downsamples transmissions (2d array) to specified wavelength values using linear interpolation. </td>
 </tr>
 
 <tr> <td> 2 </td> <td> DS_WLs </td> <td> <img src="/assets/88857710/f8a157fb-6e0f-4f42-8e9a-cebb1d3f1276"> </td> <td> Computes/downsamples wavelengths to those corresponding to pixels. </td> </tr>
