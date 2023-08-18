@@ -119,6 +119,9 @@ flowchart TD;
 
 one blurb for each VI. requires, modifies, effects, etc. model after method documentation in libraries
 
+like this:
+https://pandas.pydata.org/docs/reference/api/pandas.read_pickle.html
+
 @params, @returns, @effects or sm
 
 one on globals 
