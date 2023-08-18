@@ -115,13 +115,4 @@ flowchart TD;
 24 -.-> 25(raised_cos_sigmoid);
 26(REFS);
 ```
-## Component references
 
-one blurb for each VI. requires, modifies, effects, etc. model after method documentation in libraries
-
-like this:
-https://pandas.pydata.org/docs/reference/api/pandas.read_pickle.html
-
-@params, @returns, @effects or sm
-
-one on globals 
