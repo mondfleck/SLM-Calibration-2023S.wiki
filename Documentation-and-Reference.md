@@ -65,7 +65,7 @@ Version 2.3
 </table>
 
 ## Dependencies
-
+### Call graph
 ```mermaid
 flowchart TD;
 0 -.-> 2(DS_WLs);
@@ -80,7 +80,7 @@ flowchart TD;
 0 -.-> 13(pixel_select_handler);
 0 -.-> 5(trunc_voltages);
 0 -.-> 9(post_processing);
-0(generate_calibration) -. calls .-> 1(DS_transmissions);
+0(generate_calibration) -.-> 1(DS_transmissions);
 
 1 -.-> 21;
 3 -..-> 26;
